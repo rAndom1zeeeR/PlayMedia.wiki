@@ -21,7 +21,8 @@ Then all ton sended to new [wallet](https://tonviewer.com/UQBIv3TRB9LYEcT0WodPx_
 ![image](https://github.com/user-attachments/assets/0f12176d-7812-4a16-bd97-1a6326234fcf)
 
 
-[Farm1 Paws receiver](https://tonviewer.com/UQBwh0WSPNnXqpxbSUFVREErThGAfVOLmCQ7fd9CwK45Sicc) HEX:
+[Farm1 Paws sender1](https://tonviewer.com/EQDByRqofegOMMF-6pIDu53ZEJ-SCUCyNYoawP0i8sQq2BRs) 
+HEX:
 0:c1c91aa87de80e30c17eea9203bb9dd9109f920940b2358a1ac0fd22f2c42ad8
 Bounceable:
 EQDByRqofegOMMF-6pIDu53ZEJ-SCUCyNYoawP0i8sQq2BRs
@@ -29,7 +30,7 @@ Non-bounceable:
 UQDByRqofegOMMF-6pIDu53ZEJ-SCUCyNYoawP0i8sQq2Emp
 
 
-[Farm1 Paws receiver](https://tonviewer.com/UQBwh0WSPNnXqpxbSUFVREErThGAfVOLmCQ7fd9CwK45Sicc) 
+[Farm1 Paws sender2](https://tonviewer.com/EQBBCHU1aro7JTh8CKWS0MMPjPh1BIN50paYVUuG2Wgpd1Ff) 
 HEX:
 0:410875356aba3b25387c08a592d0c30f8cf875048379d29698554b86d9682977
 Mainnet:
@@ -38,7 +39,7 @@ EQBBCHU1aro7JTh8CKWS0MMPjPh1BIN50paYVUuG2Wgpd1Ff
 Non-bounceable:
 UQBBCHU1aro7JTh8CKWS0MMPjPh1BIN50paYVUuG2Wgpdwya
 
-[Farm1 Paws receiver](https://tonviewer.com/UQBwh0WSPNnXqpxbSUFVREErThGAfVOLmCQ7fd9CwK45Sicc)
+[Farm1 Paws receiver](https://tonviewer.com/EQBwh0WSPNnXqpxbSUFVREErThGAfVOLmCQ7fd9CwK45SnrZ)
 HEX:
 0:708745923cd9d7aa9c5b49415544412b4e11807d538b98243b7ddf42c0ae394a
 Mainnet:
