@@ -16,7 +16,10 @@ We pick any [wallet](https://tonviewer.com/UQATbvO55dgWVK9ROLn1Wx30AzYqEX6NTv_9Z
 ![image](https://github.com/user-attachments/assets/bf7fc102-1bd1-46f9-812b-ae6c1e26c3b3)
 ![image](https://github.com/user-attachments/assets/1038e0d0-740e-4242-aa68-371b8b365d46)
 
-Then all ton sended to new [wallet](https://tonviewer.com/UQBIv3TRB9LYEcT0WodPx_D5qTEjKwqZxwlhJOZKG4EnRZcH) who already have connections with 
+Then all ton sended to new [wallet](https://tonviewer.com/UQBIv3TRB9LYEcT0WodPx_D5qTEjKwqZxwlhJOZKG4EnRZcH) who already have connections
+![image](https://github.com/user-attachments/assets/a7eba238-bea4-40c7-80a0-6f5a256e26d6)
+![image](https://github.com/user-attachments/assets/0f12176d-7812-4a16-bd97-1a6326234fcf)
+
 
 [Farm1 Paws receiver](https://tonviewer.com/UQBwh0WSPNnXqpxbSUFVREErThGAfVOLmCQ7fd9CwK45Sicc) HEX:
 0:c1c91aa87de80e30c17eea9203bb9dd9109f920940b2358a1ac0fd22f2c42ad8
@@ -43,3 +46,14 @@ Bounceable:
 EQBwh0WSPNnXqpxbSUFVREErThGAfVOLmCQ7fd9CwK45SnrZ
 Non-bounceable:
 UQBwh0WSPNnXqpxbSUFVREErThGAfVOLmCQ7fd9CwK45Sicc
+
+
+HEX:
+0:66a1e72196d64d6faf48fa4b2ea861f67b0484d2d14a59caf701d8c286ce44e5
+Bounceable:
+EQBmoechltZNb69I-ksuqGH2ewSE0tFKWcr3AdjChs5E5RVn
+Non-bounceable:
+UQBmoechltZNb69I-ksuqGH2ewSE0tFKWcr3AdjChs5E5Uii
+
+After TON sended to OKX9 and TOP4-NOTCOIN who got assets from OKX9
+![image](https://github.com/user-attachments/assets/cc5ffe71-a959-4d69-87cb-ed86275469ff)
