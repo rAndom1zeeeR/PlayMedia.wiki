@@ -15,3 +15,31 @@ All incoming transactions are monotonous and have a single source of funds reple
 We pick any [wallet](https://tonviewer.com/UQATbvO55dgWVK9ROLn1Wx30AzYqEX6NTv_9ZOBiGdSlcxmm) and see same, only deployer change.
 ![image](https://github.com/user-attachments/assets/bf7fc102-1bd1-46f9-812b-ae6c1e26c3b3)
 ![image](https://github.com/user-attachments/assets/1038e0d0-740e-4242-aa68-371b8b365d46)
+
+Then all ton sended to new [wallet](https://tonviewer.com/UQBIv3TRB9LYEcT0WodPx_D5qTEjKwqZxwlhJOZKG4EnRZcH) who already have connections with 
+
+[Farm1 Paws receiver](https://tonviewer.com/UQBwh0WSPNnXqpxbSUFVREErThGAfVOLmCQ7fd9CwK45Sicc) HEX:
+0:c1c91aa87de80e30c17eea9203bb9dd9109f920940b2358a1ac0fd22f2c42ad8
+Bounceable:
+EQDByRqofegOMMF-6pIDu53ZEJ-SCUCyNYoawP0i8sQq2BRs
+Non-bounceable:
+UQDByRqofegOMMF-6pIDu53ZEJ-SCUCyNYoawP0i8sQq2Emp
+
+
+[Farm1 Paws receiver](https://tonviewer.com/UQBwh0WSPNnXqpxbSUFVREErThGAfVOLmCQ7fd9CwK45Sicc) 
+HEX:
+0:410875356aba3b25387c08a592d0c30f8cf875048379d29698554b86d9682977
+Mainnet:
+Bounceable:
+EQBBCHU1aro7JTh8CKWS0MMPjPh1BIN50paYVUuG2Wgpd1Ff
+Non-bounceable:
+UQBBCHU1aro7JTh8CKWS0MMPjPh1BIN50paYVUuG2Wgpdwya
+
+[Farm1 Paws receiver](https://tonviewer.com/UQBwh0WSPNnXqpxbSUFVREErThGAfVOLmCQ7fd9CwK45Sicc)
+HEX:
+0:708745923cd9d7aa9c5b49415544412b4e11807d538b98243b7ddf42c0ae394a
+Mainnet:
+Bounceable:
+EQBwh0WSPNnXqpxbSUFVREErThGAfVOLmCQ7fd9CwK45SnrZ
+Non-bounceable:
+UQBwh0WSPNnXqpxbSUFVREErThGAfVOLmCQ7fd9CwK45Sicc
